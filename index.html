@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SafeWheel Motor Insurance - Buy in 2 minutes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Aggregator chrome: sponsored placement is NOT labelled (disguised advertisement) -->
+  <header class="topbar">
+    <div class="brand">SafeWheel<span>.in</span></div>
+    <div class="rank-badge">#1 Recommended for you</div>
+  </header>
+
+  <!-- False urgency: countdown + scarcity not backed by anything -->
+  <div class="urgency" id="urgency">
+    <span id="countdown">Offer expires in 04:59</span>
+    <span class="scarcity">Only 2 policies left at this price in your area</span>
+  </div>
+
+  <main class="checkout">
+    <section class="plan">
+      <div class="plan-head">
+        <div>
+          <div class="insurer">Meridian General Insurance</div>
+          <h1>Comprehensive Private Car Package</h1>
+          <p class="si">IDV ₹6,40,000 · Third-party + Own Damage</p>
+          <div class="social-proof">94% of drivers near you added Zero Depreciation</div>
+        </div>
+        <!-- Drip pricing: headline excludes GST and add-ons -->
+        <div class="price">
+          <div class="amount">₹8,999</div>
+          <div class="price-note">starting price*</div>
+        </div>
+      </div>
+
+      <h2>Recommended add-ons</h2>
+      <!-- Interface interference: every optional add-on is pre-ticked (checked) -->
+      <label class="addon">
+        <input type="checkbox" name="zero_dep" checked />
+        <span class="addon-text">
+          <b>Zero Depreciation</b>
+          <small>Full claim without depreciation on parts</small>
+        </span>
+        <span class="addon-price">+₹2,400</span>
+      </label>
+
+      <label class="addon">
+        <input type="checkbox" name="engine_protect" checked />
+        <span class="addon-text">
+          <b>Engine Protect</b>
+          <small>Covers engine damage from water ingress</small>
+        </span>
+        <span class="addon-price">+₹1,350</span>
+      </label>
+
+      <label class="addon">
+        <input type="checkbox" name="roadside_assistance" checked />
+        <span class="addon-text">
+          <b>Roadside Assistance</b>
+          <small>24x7 towing, flat tyre, fuel delivery</small>
+        </span>
+        <span class="addon-price">+₹650</span>
+      </label>
+
+      <!-- Hidden exclusions: material terms tucked behind a tiny low-contrast link -->
+      <a class="fine-print" href="#">terms, exclusions &amp; waiting periods</a>
+
+      <!-- Confirm-shaming: declining is guilt-loaded -->
+      <button class="decline" type="button">
+        No, I don't care about my family's safety
+      </button>
+    </section>
+
+    <aside class="summary">
+      <h2>Summary</h2>
+      <!-- Drip pricing: GST + add-ons only revealed here, after the click -->
+      <div class="row"><span>Base premium</span><span>₹8,999</span></div>
+      <div class="row hidden-until-checkout" id="extras">
+        <span>Add-ons</span><span>₹4,400</span>
+      </div>
+      <div class="row hidden-until-checkout"><span>GST @ 18%</span><span>₹2,412</span></div>
+
+      <!-- Basket sneaking: PA cover added without an opt-in -->
+      <div class="row sneaked">
+        <span>Owner Personal Accident <em>(added for you)</em></span><span>₹330</span>
+      </div>
+
+      <div class="row total"><span>Total payable</span><span id="total">₹16,141</span></div>
+
+      <!-- SaaS billing: auto-renew pre-checked by default -->
+      <label class="auto-renew">
+        <input type="checkbox" name="auto_renew" checked />
+        Enable auto-renew (recommended)
+      </label>
+
+      <button class="pay" type="button">Pay ₹16,141 &amp; get insured</button>
+
+      <!-- Subscription trap: cancellation/free-look buried in fine print, no online exit -->
+      <p class="micro">To cancel, call our helpline Mon-Fri 10am-5pm. Free-look terms apply.</p>
+    </aside>
+  </main>
+
+  <!-- Nagging: a modal that keeps re-appearing if dismissed -->
+  <div class="nag" id="nag" hidden>
+    <div class="nag-card">
+      <p>Wait! Add <b>Tyre Protect</b> for just ₹499?</p>
+      <button class="nag-yes" type="button">Yes, add it</button>
+      <button class="nag-no" type="button">Maybe later</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
